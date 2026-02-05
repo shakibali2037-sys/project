@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <header>
+        <nav>
+            <div class="logo">PORTFOLIO</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="gradient-text">Shakil</span></h1>
+                <p class="subtitle">Creative Designer & Developer</p>
+                <div class="cta-buttons">
+                    <a href="#work" class="btn primary">View Work</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-placeholder">
+                    <div class="circle"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <p>I craft digital experiences with a focus on aesthetics and performance. Passionate about building
+                    beautiful interfaces and robust web applications.</p>
+            </div>
+        </section>
+
+        <section id="work" class="work">
+            <div class="container">
+                <h2>Selected Work</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div class="project-image gradient-1"></div>
+                        <div class="project-info">
+                            <h3>E-Commerce Platform</h3>
+                            <p>A modern shopping experience.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image gradient-2"></div>
+                        <div class="project-info">
+                            <h3>Finance Dashboard</h3>
+                            <p>Data visualization and analytics.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image gradient-3"></div>
+                        <div class="project-info">
+                            <h3>Mobile App UI</h3>
+                            <p>Sleek and intuitive mobile design.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p>Have a project in mind? Let's talk.</p>
+                <a href="mailto:email@example.com" class="btn primary">Send Email</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shakil. All rights reserved.</p>
+    </footer>
+    <canvas id="trail-canvas"></canvas>
+    <script src="script.js"></script>
+</body>
+
+</html>
